@@ -1,0 +1,114 @@
+body {
+    font-family: "Segoe UI", Roboto, sans-serif;
+    background: #f7f9fc;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+h2 {
+    color: #283593;
+    font-size: 28px;
+    text-align: center;
+}
+
+h3 {
+    color: #3949ab;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* ===== STATUS BAR ===== */
+#status {
+    background-color: #e8eaf6;
+    border-left: 5px solid #283593;
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* ===== HISTORY BOX ===== */
+#messages {
+    background: #212121;
+    columns: #e0e0e0;
+    font-family: "Consolasa", monospace;
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid #424242;
+    font-size: 14px;
+
+}
+
+#messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+#messages::-webkit-scrollbar-thumb {
+    background: #616161;
+    border-radius: 4px;
+}
+
+/* ===== CLEAR BUTTON ===== */
+
+#btnClear {
+    padding: 8px 14px;
+    background-color: #d32f2f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+#btnClear:hover {
+    background-color: #b71c1c;
+}
+
+/* ===== DEVICE GRID ===== */
+#devices {
+    display: flex;
+    gap: 15px;
+    /* khoảng cách giữa các ô */
+    margin-top: 10px;
+    justify-content: center;
+}
+
+.device-box {
+    background: white;
+    width: 120px;
+    /* kích thước ô vuông */
+    height: 120px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.device-label {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.device-value {
+    font-size: 22px;
+    color: #1a73e8;
+    font-weight: bold;
+}
+
+/* Responsive khi màn nhỏ */
+@media (max-width: 600px) {
+    #devices {
+        flex-wrap: wrap;
+        /* nếu nhỏ quá thì tự xuống hàng */
+        justify-content: center;
+    }
+
+    .device-box {
+        width: 45%;
+    }
+}

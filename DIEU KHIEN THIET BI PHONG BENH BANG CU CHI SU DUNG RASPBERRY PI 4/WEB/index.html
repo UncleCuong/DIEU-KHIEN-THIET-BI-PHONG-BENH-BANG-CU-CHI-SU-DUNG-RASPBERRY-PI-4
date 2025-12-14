@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="assets/style.css">
+    <title>MQTT Viewer</title>
+</head>
+
+<body>
+
+    <h2>Danh sách thiết bị </h2>
+    <div id="status">Đang kết nối với MQTT....</div>
+
+    <h3>Thiết bị</h3>
+    <div id="devices">
+        <div class="device-box">
+            <div class="device-label">Lamp1</div>
+            <div class="device-value" id="lamp1">?</div>
+        </div>
+
+        <div class="device-box">
+            <div class="device-label">Lamp2</div>
+            <div class="device-value" id="lamp2">?</div>
+        </div>
+
+        <div class="device-box">
+            <div class="device-label">Fan1</div>
+            <div class="device-value" id="fan1">?</div>
+        </div>
+
+        <div class="device-box">
+            <div class="device-label">Fan2</div>
+            <div class="device-value" id="fan2">?</div>
+        </div>
+    </div>
+
+
+    <h3>Lịch sử thay đổi</h3>
+    <button id="btnClear">Clear History</button>
+
+    <pre id="messages"
+        style="background:#f2f2f2; padding:10px; height:200px; overflow-y:scroll; white-space:pre-wrap;"></pre>
+
+    <!-- MQTT.js CDN -->
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+
+    <!-- App JS -->
+    <script src="assets/func.js"></script>
+
+</body>
+
+</html>
